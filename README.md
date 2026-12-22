@@ -1,9 +1,9 @@
 <pre>
-                 Type theory, Category theory, Functional Programming, x86_64, OSDev, RISC-V, IR, Shell,
-                 Vulkan, eBPF, Unix-based operating systems, Rust, Nim, Haskell, C, Graphics Programming,
-                 Compilers, Emulation, Colemak-DH layout, Wayland, TempleOS, CUDA programming, NixOS, 
-                 3x3 Rubiks-cube, Linux kernel. Topology, Assembly, Esoteric programming languages, HolyC,
-                 GUI programming, LLVM, Genetic Algorithm, Fuzzy logic, Markov Chains  etc etc  
+Type theory, Category theory, Functional Programming, x86_64, OSDev, RISC-V, IR, Shell,
+Vulkan, eBPF, Unix-based operating systems, Rust, Nim, Haskell, C, Graphics Programming,
+Compilers, Emulation, Colemak-DH layout, Wayland, TempleOS, CUDA programming, NixOS, 
+3x3 Rubiks-cube, Linux kernel. Topology, Assembly, Esoteric programming languages, HolyC,
+GUI programming, LLVM, Genetic Algorithm, Fuzzy logic, Markov Chains  etc etc  
                  
 </pre>
 
