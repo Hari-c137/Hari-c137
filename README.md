@@ -9,6 +9,18 @@ GUI programming, LLVM, Genetic Algorithm, Fuzzy logic, Markov Chains  etc etc
 -->
 
 <!--START_SECTION:waka-->
+
+```rust
+From: 07 April 2025 - To: 30 December 2026
+
+Total Time: 301 hrs 55 mins
+
+Nix                   59 hrs 40 mins        >>>>---------------------   17.64 %
+Rust                  46 hrs 52 mins        >>>----------------------   13.86 %
+C                     38 hrs 35 mins        >>>----------------------   11.41 %
+Other                 36 hrs 20 mins        >>>----------------------   10.75 %
+```
+
 <!--END_SECTION:waka-->
 
 
