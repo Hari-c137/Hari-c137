@@ -7,6 +7,11 @@ GUI programming, LLVM, Genetic Algorithm, Fuzzy logic, Markov Chains  etc etc
                  
 </pre>
 -->
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
+
+
 <hr>
 
 My personal projects are hosted and maintained over at [Codeberg](https://codeberg.org/clearlyopaque/) <br>
