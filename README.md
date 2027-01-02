@@ -11,7 +11,7 @@ GUI programming, LLVM, Genetic Algorithm, Fuzzy logic, Markov Chains  etc etc
 <!--START_SECTION:waka-->
 
 ```rust
-From: 07 April 2025 - To: 30 December 2026
+From: 07 April 2025 - To: 31 December 2026
 
 Total Time: 301 hrs 55 mins
 
